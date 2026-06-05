@@ -1,0 +1,2 @@
+Get data for each city => {city: JSON data} in Invoke-ApiIngest
+Parse the {city: JSON data} hash table and create 
